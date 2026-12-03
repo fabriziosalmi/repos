@@ -30,7 +30,8 @@ astro-frontend/dist/
 astro-frontend/.astro/
 astro-frontend/node_modules/
 astro-frontend/.vercel/
-docs/
+# docs/ is not ignored: it is the GitHub Pages source (main:/docs). The
+# deploy workflow rebuilds it from astro-frontend/dist and commits it.
 public_data/
 
 # ==============================================================================
