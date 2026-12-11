@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+type: software
+message: "If you use repos in research, benchmarks, or production documentation, please cite it as below."
+title: "repos"
+abstract: "My repositories"
+authors:
+  - family-names: "Salmi"
+    given-names: "Fabrizio"
+    alias: "fabriziosalmi"
+repository-code: "https://github.com/fabriziosalmi/repos"
+url: "https://github.com/fabriziosalmi/repos"
+license: "AGPL-3.0"
+version: "6.0.0"
+date-released: "2026-02-01"
+keywords:
+  - "automation"
+  - "github-stars"
+  - "github-stats"
+  - "repositories"
+  - "tracker"
+  - "python"
+  - "open-source"
