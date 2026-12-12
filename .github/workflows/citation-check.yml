@@ -1,0 +1,47 @@
+name: Citation check
+
+# Every public repository has a CITATION.cff that names its latest release. Most
+# update it in the release commit; this finds the ones that did not.
+on:
+  schedule:
+    - cron: '23 6 * * *'
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - citation_fleet.py
+      - test_citation_fleet.py
+      - .github/workflows/citation-check.yml
+
+permissions:
+  contents: read
+
+jobs:
+  citation:
+    name: CITATION.cff names the latest release
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Test the check
+        run: python3 test_citation_fleet.py
+
+      - name: Compare every public repository
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.repository_owner }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          status=0
+          python3 citation_fleet.py "$OWNER" > report.txt || status=$?
+          cat report.txt
+          { echo '```text'; cat report.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+          # A difference in another repository is not the fault of a pull request
+          # here. Status 2, the check could not run, always fails.
+          if [ "$status" -eq 1 ] && [ "$EVENT" = pull_request ]; then
+            echo "::warning::CITATION.cff differs from the latest release in some repository, see the report"
+            status=0
+          fi
+          exit "$status"
