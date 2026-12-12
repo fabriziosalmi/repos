@@ -65,7 +65,8 @@ class Run(unittest.TestCase):
     def test_exit_status(self):
         self.assertEqual(self.status(answer([repo(cff())])), 0)
         self.assertEqual(self.status(answer([repo(cff("1.2.2"))])), 1)
-        self.assertEqual(self.status(answer([repo(cff())]), tagged=cff("1.2.2")), 1)
+        self.assertEqual(self.status(answer([repo(cff())]), tagged=cff("1.2.2")), 0)
+        self.assertEqual(self.status(answer([repo(cff(day="2026-11-29"))])), 1)
         self.assertEqual(self.status(answer([repo(cff())], total=2)), 2)
         self.assertEqual(self.status(answer([], code=1)), 2)
 
