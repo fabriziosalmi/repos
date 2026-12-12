@@ -129,7 +129,7 @@ TITLES = {
     "near": "Right version, one day away (release prepared the day before, or time zone)",
     "missing": "No CITATION.cff",
     "unreleased": "CITATION.cff, but no numbered release to compare with",
-    "tagged": "Right now, but the tagged tree cites another version: the release was tagged too early",
+    "tagged": "Right now, but the tagged tree cites another version (the next release clears it)",
     "proven": "Version and day match, and the tagged tree cites its own tag",
     "ok": "Version and day match; the release is older than its CITATION.cff",
 }
@@ -157,7 +157,9 @@ def main(arguments):
             print(f"\n{title}: {len(group)}")
             for _, detail, name, stars, releases in group:
                 print(f"  {name} ({stars} stars, {releases} releases): {detail}")
-    return int(any(row[0] in ("wrong", "date", "tagged") for row in rows))
+    # "tagged" is reported and is not an error: main is already right, and a
+    # published tag does not move, so only the next release can clear it.
+    return int(any(row[0] in ("wrong", "date") for row in rows))
 
 
 if __name__ == "__main__":
