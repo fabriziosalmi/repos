@@ -30,7 +30,7 @@ jobs:
       # Pinned to a commit rather than @v1: a moving tag means trusting the
       # upstream repository not to change under us.
       - name: Run slopless
-        uses: fabriziosalmi/slopless@ac592ee0b0911c3071faf36871284dc487089886 # v1.18.2
+        uses: fabriziosalmi/slopless@2308fa027dedeec0acefd9af08e5595e0580db13 # v1.18.3
         with:
           patterns: "lib/**/*.py *.py *.md docs/**/*.md astro-frontend/src/**/*.astro"
           format: sarif
