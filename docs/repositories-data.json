@@ -4,9 +4,9 @@
         "name": "certmate",
         "full_name": "fabriziosalmi/certmate",
         "description": "Self-hosted control plane for TLS certificates, ready for 47-day certificates: issue, renew, discover, inventory and deploy them, and serve ACME for internal names and IPv4 addresses",
-        "stars": 1521,
-        "forks": 127,
-        "watchers": 1521,
+        "stars": 1523,
+        "forks": 130,
+        "watchers": 1523,
         "language": "Python",
         "archived": false,
         "disabled": false,
@@ -14,32 +14,32 @@
         "fork": false,
         "license": "MIT License",
         "default_branch": "main",
-        "open_issues_count": 32,
-        "size": 28134,
-        "last_update": "2026-12-15T20:24:32+00:00",
+        "open_issues_count": 29,
+        "size": 27783,
+        "last_update": "2026-12-24T15:39:06+00:00",
         "created_at_api": "2025-06-24T07:16:05+00:00",
         "has_issues": true,
-        "commits": 1548,
+        "commits": 1558,
         "contributors": 22,
-        "last_update_str": "4 days ago",
-        "avg_issue_resolution_time": 679169.7716535433,
+        "last_update_str": "2 days ago",
+        "avg_issue_resolution_time": 679341.0992167102,
         "closed_issues_count": 1,
         "processed_details": true,
         "language_stats": {
             "Python": {
-                "bytes": 10581317,
-                "percentage": 84.77
+                "bytes": 10656065,
+                "percentage": 84.79
             },
             "JavaScript": {
-                "bytes": 961247,
-                "percentage": 7.7
+                "bytes": 969134,
+                "percentage": 7.71
             },
             "HTML": {
-                "bytes": 771746,
-                "percentage": 6.18
+                "bytes": 773377,
+                "percentage": 6.15
             },
             "Shell": {
-                "bytes": 104690,
+                "bytes": 105026,
                 "percentage": 0.84
             },
             "CSS": {
@@ -63,7 +63,7 @@
                 "percentage": 0.0
             }
         },
-        "version": "v2.64.2",
+        "version": "v2.64.3",
         "status": "🔥 ACTIVE",
         "momentum": {
             "score": 0,
@@ -74,7 +74,7 @@
         "issue_health": {
             "health_score": 60.0,
             "status": "moderate",
-            "avg_response_hours": 384.1,
+            "avg_response_hours": 541.0,
             "stale_issues_count": 0
         },
         "bus_factor": {
@@ -88,7 +88,7 @@
         "full_name": "fabriziosalmi/caddy-waf",
         "description": "Caddy WAF (Regex Rules, IP and DNS filtering, Rate Limiting, GeoIP, Tor, Anomaly Detection)",
         "stars": 907,
-        "forks": 39,
+        "forks": 40,
         "watchers": 907,
         "language": "Go",
         "archived": false,
@@ -97,45 +97,45 @@
         "fork": false,
         "license": "GNU Affero General Public License v3.0",
         "default_branch": "main",
-        "open_issues_count": 4,
-        "size": 10377,
-        "last_update": "2026-12-11T22:29:04+00:00",
+        "open_issues_count": 6,
+        "size": 10523,
+        "last_update": "2026-12-24T12:23:54+00:00",
         "created_at_api": "2025-01-02T12:13:56+00:00",
         "has_issues": true,
-        "commits": 810,
+        "commits": 812,
         "contributors": 12,
-        "last_update_str": "1 weeks ago",
-        "avg_issue_resolution_time": 1667166.9344262294,
+        "last_update_str": "2 days ago",
+        "avg_issue_resolution_time": 1596711.3846153845,
         "closed_issues_count": 1,
         "processed_details": true,
         "language_stats": {
             "Go": {
-                "bytes": 553304,
-                "percentage": 62.89
+                "bytes": 593296,
+                "percentage": 64.5
             },
             "Python": {
                 "bytes": 290919,
-                "percentage": 33.07
+                "percentage": 31.63
             },
             "Shell": {
                 "bytes": 13707,
-                "percentage": 1.56
+                "percentage": 1.49
             },
             "JavaScript": {
                 "bytes": 9698,
-                "percentage": 1.1
+                "percentage": 1.05
             },
             "CSS": {
                 "bytes": 6228,
-                "percentage": 0.71
+                "percentage": 0.68
             },
             "HTML": {
                 "bytes": 3088,
-                "percentage": 0.35
+                "percentage": 0.34
             },
             "Dockerfile": {
                 "bytes": 2386,
-                "percentage": 0.27
+                "percentage": 0.26
             },
             "Makefile": {
                 "bytes": 451,
@@ -143,7 +143,7 @@
             }
         },
         "version": "v0.4.19",
-        "status": "✅ ACTIVE",
+        "status": "🔥 ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -151,9 +151,9 @@
             "trend": "stable"
         },
         "issue_health": {
-            "health_score": 80.0,
+            "health_score": 100,
             "status": "healthy",
-            "avg_response_hours": 48.3,
+            "avg_response_hours": 4.4,
             "stale_issues_count": 0
         },
         "bus_factor": {
@@ -176,14 +176,14 @@
         "fork": false,
         "license": "GNU Affero General Public License v3.0",
         "default_branch": "main",
-        "open_issues_count": 0,
-        "size": 6138,
-        "last_update": "2026-12-19T20:58:08+00:00",
+        "open_issues_count": 2,
+        "size": 6153,
+        "last_update": "2026-12-24T17:23:58+00:00",
         "created_at_api": "2024-05-16T05:06:54+00:00",
         "has_issues": true,
         "commits": 898,
         "contributors": 6,
-        "last_update_str": "4 hours ago",
+        "last_update_str": "2 days ago",
         "avg_issue_resolution_time": 4950486.725,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -210,9 +210,9 @@
             "trend": "stable"
         },
         "issue_health": {
-            "health_score": 100,
+            "health_score": 90.0,
             "status": "healthy",
-            "avg_response_hours": 0,
+            "avg_response_hours": 0.0,
             "stale_issues_count": 0
         },
         "bus_factor": {
@@ -235,14 +235,14 @@
         "fork": false,
         "license": "MIT License",
         "default_branch": "main",
-        "open_issues_count": 5,
-        "size": 3006,
-        "last_update": "2026-12-12T21:42:03+00:00",
+        "open_issues_count": 7,
+        "size": 3201,
+        "last_update": "2026-12-26T21:42:10+00:00",
         "created_at_api": "2024-12-21T00:00:15+00:00",
         "has_issues": true,
-        "commits": 349,
+        "commits": 350,
         "contributors": 8,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "3 hours ago",
         "avg_issue_resolution_time": 994747.5294117647,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -252,7 +252,7 @@
                 "percentage": 100.0
             }
         },
-        "version": "2026-12-02-crs-v4.31.0",
+        "version": "2026-12-23-crs-v4.32.0",
         "status": "🔥 ACTIVE",
         "momentum": {
             "score": 0,
@@ -263,7 +263,7 @@
         "issue_health": {
             "health_score": 60.0,
             "status": "moderate",
-            "avg_response_hours": 528.0,
+            "avg_response_hours": 283.2,
             "stale_issues_count": 0
         },
         "bus_factor": {
@@ -288,12 +288,12 @@
         "default_branch": "main",
         "open_issues_count": 2,
         "size": 19174,
-        "last_update": "2026-12-12T03:41:55+00:00",
+        "last_update": "2026-12-26T03:41:59+00:00",
         "created_at_api": "2024-09-28T11:30:27+00:00",
         "has_issues": true,
         "commits": 165,
         "contributors": 8,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "21 hours ago",
         "avg_issue_resolution_time": 3002686.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -316,9 +316,9 @@
             "trend": "stable"
         },
         "issue_health": {
-            "health_score": 70.0,
-            "status": "moderate",
-            "avg_response_hours": 168.0,
+            "health_score": 90.0,
+            "status": "healthy",
+            "avg_response_hours": 0.0,
             "stale_issues_count": 0
         },
         "bus_factor": {
@@ -331,9 +331,9 @@
         "name": "proxmox-lxc-autoscale",
         "full_name": "fabriziosalmi/proxmox-lxc-autoscale",
         "description": "Automatically scale LXC containers resources on Proxmox hosts",
-        "stars": 265,
+        "stars": 266,
         "forks": 15,
-        "watchers": 265,
+        "watchers": 266,
         "language": "Python",
         "archived": false,
         "disabled": false,
@@ -343,7 +343,7 @@
         "default_branch": "main",
         "open_issues_count": 16,
         "size": 1548,
-        "last_update": "2026-12-16T18:33:49+00:00",
+        "last_update": "2026-12-23T18:33:34+00:00",
         "created_at_api": "2024-08-13T21:49:22+00:00",
         "has_issues": true,
         "commits": 715,
@@ -383,9 +383,9 @@
             "trend": "stable"
         },
         "issue_health": {
-            "health_score": 41.9,
-            "status": "needs_attention",
-            "avg_response_hours": 56.0,
+            "health_score": 61.9,
+            "status": "moderate",
+            "avg_response_hours": 0.0,
             "stale_issues_count": 15
         },
         "bus_factor": {
@@ -409,13 +409,13 @@
         "license": "MIT License",
         "default_branch": "main",
         "open_issues_count": 14,
-        "size": 41693,
-        "last_update": "2026-12-18T08:08:05+00:00",
+        "size": 41747,
+        "last_update": "2026-12-26T23:34:59+00:00",
         "created_at_api": "2025-06-15T22:14:52+00:00",
         "has_issues": true,
         "commits": 930,
         "contributors": 8,
-        "last_update_str": "yesterday",
+        "last_update_str": "1 hours ago",
         "avg_issue_resolution_time": 220832.0340909091,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -476,7 +476,7 @@
         "issue_health": {
             "health_score": 80.0,
             "status": "healthy",
-            "avg_response_hours": 78.2,
+            "avg_response_hours": 153.2,
             "stale_issues_count": 0
         },
         "bus_factor": {
@@ -489,9 +489,9 @@
         "name": "brandkit",
         "full_name": "fabriziosalmi/brandkit",
         "description": "Yet another brand assets generator",
-        "stars": 93,
+        "stars": 94,
         "forks": 12,
-        "watchers": 93,
+        "watchers": 94,
         "language": "Python",
         "archived": false,
         "disabled": false,
@@ -506,7 +506,7 @@
         "has_issues": true,
         "commits": 91,
         "contributors": 5,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -566,14 +566,14 @@
         "fork": false,
         "license": "MIT License",
         "default_branch": "main",
-        "open_issues_count": 1,
-        "size": 1421,
-        "last_update": "2026-12-11T23:29:25+00:00",
+        "open_issues_count": 2,
+        "size": 1425,
+        "last_update": "2026-12-20T20:41:56+00:00",
         "created_at_api": "2024-08-24T22:01:54+00:00",
         "has_issues": true,
         "commits": 215,
         "contributors": 6,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "6 days ago",
         "avg_issue_resolution_time": 18749597.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -592,7 +592,7 @@
             }
         },
         "version": "v1.4.3",
-        "status": "✅ ACTIVE",
+        "status": "🔥 ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -602,7 +602,7 @@
         "issue_health": {
             "health_score": 90.0,
             "status": "healthy",
-            "avg_response_hours": 43.0,
+            "avg_response_hours": 21.5,
             "stale_issues_count": 0
         },
         "bus_factor": {
@@ -616,7 +616,7 @@
         "full_name": "fabriziosalmi/blacklists",
         "description": "Daily updated domains blacklist 🚫",
         "stars": 71,
-        "forks": 6,
+        "forks": 7,
         "watchers": 71,
         "language": "Python",
         "archived": false,
@@ -625,15 +625,15 @@
         "fork": false,
         "license": "GNU General Public License v3.0",
         "default_branch": "main",
-        "open_issues_count": 9,
-        "size": 31274,
-        "last_update": "2026-12-20T00:23:49+00:00",
+        "open_issues_count": 8,
+        "size": 32123,
+        "last_update": "2026-12-27T00:25:02+00:00",
         "created_at_api": "2025-03-22T11:49:27+00:00",
         "has_issues": true,
-        "commits": 642,
-        "contributors": 8,
-        "last_update_str": "48 minutes ago",
-        "avg_issue_resolution_time": 2888954.3333333335,
+        "commits": 658,
+        "contributors": 9,
+        "last_update_str": "46 minutes ago",
+        "avg_issue_resolution_time": 2663156.3666666667,
         "closed_issues_count": 1,
         "processed_details": true,
         "language_stats": {
@@ -655,9 +655,9 @@
             "trend": "stable"
         },
         "issue_health": {
-            "health_score": 40.0,
+            "health_score": 38.8,
             "status": "needs_attention",
-            "avg_response_hours": 775.9,
+            "avg_response_hours": 770.8,
             "stale_issues_count": 3
         },
         "bus_factor": {
@@ -687,7 +687,7 @@
         "has_issues": true,
         "commits": 42,
         "contributors": 1,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -727,11 +727,11 @@
         "license": "MIT License",
         "default_branch": "main",
         "open_issues_count": 1,
-        "size": 5904,
-        "last_update": "2026-12-19T04:02:34+00:00",
+        "size": 5900,
+        "last_update": "2026-12-26T04:02:27+00:00",
         "created_at_api": "2023-09-03T20:50:17+00:00",
         "has_issues": true,
-        "commits": 948,
+        "commits": 955,
         "contributors": 7,
         "last_update_str": "21 hours ago",
         "avg_issue_resolution_time": 28495952.0,
@@ -756,9 +756,9 @@
             "trend": "stable"
         },
         "issue_health": {
-            "health_score": 90.0,
-            "status": "healthy",
-            "avg_response_hours": 0.0,
+            "health_score": 70.0,
+            "status": "moderate",
+            "avg_response_hours": 168.0,
             "stale_issues_count": 0
         },
         "bus_factor": {
@@ -771,9 +771,9 @@
         "name": "secure-proxy-manager",
         "full_name": "fabriziosalmi/secure-proxy-manager",
         "description": "Secure proxy solution with filtering, real-time monitoring and a modern web UI.",
-        "stars": 51,
-        "forks": 6,
-        "watchers": 51,
+        "stars": 52,
+        "forks": 7,
+        "watchers": 52,
         "language": "Go",
         "archived": false,
         "disabled": false,
@@ -781,14 +781,14 @@
         "fork": false,
         "license": "MIT License",
         "default_branch": "main",
-        "open_issues_count": 22,
-        "size": 53346,
-        "last_update": "2026-12-16T07:41:24+00:00",
+        "open_issues_count": 26,
+        "size": 53407,
+        "last_update": "2026-12-21T17:25:20+00:00",
         "created_at_api": "2024-12-30T10:05:07+00:00",
         "has_issues": true,
         "commits": 1128,
         "contributors": 5,
-        "last_update_str": "3 days ago",
+        "last_update_str": "5 days ago",
         "avg_issue_resolution_time": 1083955.6860465116,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -841,7 +841,7 @@
         "issue_health": {
             "health_score": 60.0,
             "status": "moderate",
-            "avg_response_hours": 309.3,
+            "avg_response_hours": 257.6,
             "stale_issues_count": 0
         },
         "bus_factor": {
@@ -855,7 +855,7 @@
         "full_name": "fabriziosalmi/caddy-mib",
         "description": "Track and ban client IPs generating repetitive errors on Caddy",
         "stars": 49,
-        "forks": 5,
+        "forks": 6,
         "watchers": 49,
         "language": "Go",
         "archived": false,
@@ -864,15 +864,15 @@
         "fork": false,
         "license": "GNU Affero General Public License v3.0",
         "default_branch": "main",
-        "open_issues_count": 2,
+        "open_issues_count": 1,
         "size": 330,
         "last_update": "2026-12-11T10:44:59+00:00",
         "created_at_api": "2025-01-05T21:26:57+00:00",
         "has_issues": true,
         "commits": 89,
         "contributors": 4,
-        "last_update_str": "1 weeks ago",
-        "avg_issue_resolution_time": 19560207.0,
+        "last_update_str": "2 weeks ago",
+        "avg_issue_resolution_time": 15663515.8,
         "closed_issues_count": 1,
         "processed_details": true,
         "language_stats": {
@@ -894,7 +894,7 @@
             "trend": "stable"
         },
         "issue_health": {
-            "health_score": 75.0,
+            "health_score": 60.0,
             "status": "moderate",
             "avg_response_hours": 0,
             "stale_issues_count": 1
@@ -920,11 +920,11 @@
         "license": "MIT License",
         "default_branch": "main",
         "open_issues_count": 13,
-        "size": 7625,
-        "last_update": "2026-12-14T05:29:22+00:00",
+        "size": 8319,
+        "last_update": "2026-12-21T05:31:09+00:00",
         "created_at_api": "2026-05-01T17:08:46+00:00",
         "has_issues": true,
-        "commits": 500,
+        "commits": 503,
         "contributors": 5,
         "last_update_str": "5 days ago",
         "avg_issue_resolution_time": 204758.79881656804,
@@ -955,7 +955,7 @@
         "issue_health": {
             "health_score": 48.5,
             "status": "needs_attention",
-            "avg_response_hours": 1811.4,
+            "avg_response_hours": 1832.4,
             "stale_issues_count": 5
         },
         "bus_factor": {
@@ -979,8 +979,8 @@
         "license": "MIT License",
         "default_branch": "main",
         "open_issues_count": 3,
-        "size": 671,
-        "last_update": "2026-12-16T09:43:36+00:00",
+        "size": 672,
+        "last_update": "2026-12-23T09:43:44+00:00",
         "created_at_api": "2024-09-03T21:55:27+00:00",
         "has_issues": true,
         "commits": 187,
@@ -1040,7 +1040,7 @@
         "has_issues": true,
         "commits": 116,
         "contributors": 1,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -1091,7 +1091,7 @@
         "has_issues": true,
         "commits": 444,
         "contributors": 5,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 61.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -1106,7 +1106,7 @@
             }
         },
         "version": "v1.1.2",
-        "status": "🔥 ACTIVE",
+        "status": "✅ ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -1139,14 +1139,14 @@
         "fork": false,
         "license": "GNU Affero General Public License v3.0",
         "default_branch": "main",
-        "open_issues_count": 6,
-        "size": 6044,
-        "last_update": "2026-12-14T14:37:13+00:00",
+        "open_issues_count": 7,
+        "size": 6132,
+        "last_update": "2026-12-23T02:12:05+00:00",
         "created_at_api": "2025-12-08T11:58:07+00:00",
         "has_issues": true,
         "commits": 335,
         "contributors": 5,
-        "last_update_str": "5 days ago",
+        "last_update_str": "3 days ago",
         "avg_issue_resolution_time": 1619982.111111111,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -1199,7 +1199,7 @@
         "issue_health": {
             "health_score": 100,
             "status": "healthy",
-            "avg_response_hours": 0.0,
+            "avg_response_hours": 28.0,
             "stale_issues_count": 0
         },
         "bus_factor": {
@@ -1229,7 +1229,7 @@
         "has_issues": true,
         "commits": 52,
         "contributors": 3,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -1252,7 +1252,7 @@
             }
         },
         "version": "v0.1.0",
-        "status": "🔥 ACTIVE",
+        "status": "✅ ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -1286,11 +1286,11 @@
         "license": "MIT License",
         "default_branch": "main",
         "open_issues_count": 2,
-        "size": 30361,
-        "last_update": "2026-12-14T22:44:54+00:00",
+        "size": 30364,
+        "last_update": "2026-12-21T22:48:27+00:00",
         "created_at_api": "2025-04-14T15:49:03+00:00",
         "has_issues": true,
-        "commits": 127,
+        "commits": 128,
         "contributors": 2,
         "last_update_str": "5 days ago",
         "avg_issue_resolution_time": 2093.5,
@@ -1323,9 +1323,9 @@
             "trend": "stable"
         },
         "issue_health": {
-            "health_score": 100,
-            "status": "healthy",
-            "avg_response_hours": 0.0,
+            "health_score": 60.0,
+            "status": "moderate",
+            "avg_response_hours": 168.1,
             "stale_issues_count": 0
         },
         "bus_factor": {
@@ -1355,7 +1355,7 @@
         "has_issues": true,
         "commits": 95,
         "contributors": 2,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -1400,8 +1400,8 @@
         "license": "Apache License 2.0",
         "default_branch": "master",
         "open_issues_count": 10,
-        "size": 40593,
-        "last_update": "2026-12-14T05:13:35+00:00",
+        "size": 40594,
+        "last_update": "2026-12-21T05:13:03+00:00",
         "created_at_api": "2026-04-12T14:40:19+00:00",
         "has_issues": true,
         "commits": 623,
@@ -1463,7 +1463,7 @@
         "issue_health": {
             "health_score": 60.0,
             "status": "moderate",
-            "avg_response_hours": 2231.0,
+            "avg_response_hours": 2279.0,
             "stale_issues_count": 0
         },
         "bus_factor": {
@@ -1476,9 +1476,9 @@
         "name": "aidlp",
         "full_name": "fabriziosalmi/aidlp",
         "description": "Data Loss Prevention (DLP) for LLM endpoints.",
-        "stars": 23,
+        "stars": 24,
         "forks": 4,
-        "watchers": 23,
+        "watchers": 24,
         "language": "Python",
         "archived": false,
         "disabled": false,
@@ -1486,14 +1486,14 @@
         "fork": false,
         "license": "MIT License",
         "default_branch": "main",
-        "open_issues_count": 2,
-        "size": 954,
-        "last_update": "2026-12-15T23:16:44+00:00",
+        "open_issues_count": 3,
+        "size": 1088,
+        "last_update": "2026-12-21T23:55:33+00:00",
         "created_at_api": "2025-12-01T09:04:27+00:00",
         "has_issues": true,
         "commits": 151,
         "contributors": 3,
-        "last_update_str": "4 days ago",
+        "last_update_str": "5 days ago",
         "avg_issue_resolution_time": 5879205.133333334,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -1522,7 +1522,7 @@
         "issue_health": {
             "health_score": 90.0,
             "status": "healthy",
-            "avg_response_hours": 0.8,
+            "avg_response_hours": 0.4,
             "stale_issues_count": 0
         },
         "bus_factor": {
@@ -1598,7 +1598,7 @@
         "has_issues": true,
         "commits": 51,
         "contributors": 1,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 8412306.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -1649,7 +1649,7 @@
         "has_issues": true,
         "commits": 59,
         "contributors": 3,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 3716695.3333333335,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -1684,7 +1684,7 @@
         "full_name": "fabriziosalmi/naso",
         "description": "Self-hosted breach and dark-web exposure monitoring: ingest leaks, correlate identities, triage with a local LLM. Your infrastructure, your data.",
         "stars": 13,
-        "forks": 1,
+        "forks": 2,
         "watchers": 13,
         "language": "Python",
         "archived": false,
@@ -1693,9 +1693,9 @@
         "fork": false,
         "license": "GNU Affero General Public License v3.0",
         "default_branch": "main",
-        "open_issues_count": 3,
+        "open_issues_count": 4,
         "size": 7999,
-        "last_update": "2026-12-14T19:55:52+00:00",
+        "last_update": "2026-12-21T19:55:36+00:00",
         "created_at_api": "2026-04-16T14:40:37+00:00",
         "has_issues": true,
         "commits": 156,
@@ -1747,9 +1747,72 @@
             "trend": "stable"
         },
         "issue_health": {
-            "health_score": 100,
+            "health_score": 80.0,
             "status": "healthy",
-            "avg_response_hours": 0.0,
+            "avg_response_hours": 50.9,
+            "stale_issues_count": 0
+        },
+        "bus_factor": {
+            "bus_factor": 2,
+            "risk_level": "moderate"
+        }
+    },
+    {
+        "url": "https://github.com/fabriziosalmi/nginx-waf-ai",
+        "name": "nginx-waf-ai",
+        "full_name": "fabriziosalmi/nginx-waf-ai",
+        "description": "Automatically detect threats and deploy WAF rules using machine learning",
+        "stars": 13,
+        "forks": 5,
+        "watchers": 13,
+        "language": "HTML",
+        "archived": false,
+        "disabled": false,
+        "private": false,
+        "fork": false,
+        "license": "MIT License",
+        "default_branch": "main",
+        "open_issues_count": 1,
+        "size": 4537,
+        "last_update": "2026-12-11T11:25:11+00:00",
+        "created_at_api": "2025-07-20T10:21:29+00:00",
+        "has_issues": true,
+        "commits": 82,
+        "contributors": 4,
+        "last_update_str": "2 weeks ago",
+        "avg_issue_resolution_time": 10589695.666666666,
+        "closed_issues_count": 1,
+        "processed_details": true,
+        "language_stats": {
+            "HTML": {
+                "bytes": 446494,
+                "percentage": 51.19
+            },
+            "Python": {
+                "bytes": 414086,
+                "percentage": 47.47
+            },
+            "Shell": {
+                "bytes": 9605,
+                "percentage": 1.1
+            },
+            "Dockerfile": {
+                "bytes": 2065,
+                "percentage": 0.24
+            }
+        },
+        "version": "v0.1.0",
+        "status": "✅ ACTIVE",
+        "momentum": {
+            "score": 0,
+            "stars_7d": 0,
+            "stars_30d": 0,
+            "trend": "stable"
+        },
+        "issue_health": {
+            "health_score": 90.0,
+            "status": "healthy",
+            "avg_response_hours": 0,
             "stale_issues_count": 0
         },
         "bus_factor": {
@@ -1779,7 +1842,7 @@
         "has_issues": true,
         "commits": 527,
         "contributors": 3,
-        "last_update_str": "2 days ago",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 2552084.5833333335,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -1822,7 +1885,7 @@
             }
         },
         "version": "v1.39.6",
-        "status": "🔥 ACTIVE",
+        "status": "✅ ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -1832,75 +1895,12 @@
         "issue_health": {
             "health_score": 58.3,
             "status": "moderate",
-            "avg_response_hours": 198.0,
+            "avg_response_hours": 207.9,
             "stale_issues_count": 1
         },
         "bus_factor": {
             "bus_factor": 1,
             "risk_level": "critical"
-        }
-    },
-    {
-        "url": "https://github.com/fabriziosalmi/nginx-waf-ai",
-        "name": "nginx-waf-ai",
-        "full_name": "fabriziosalmi/nginx-waf-ai",
-        "description": "Automatically detect threats and deploy WAF rules using machine learning",
-        "stars": 12,
-        "forks": 5,
-        "watchers": 12,
-        "language": "HTML",
-        "archived": false,
-        "disabled": false,
-        "private": false,
-        "fork": false,
-        "license": "MIT License",
-        "default_branch": "main",
-        "open_issues_count": 1,
-        "size": 4537,
-        "last_update": "2026-12-11T11:25:11+00:00",
-        "created_at_api": "2025-07-20T10:21:29+00:00",
-        "has_issues": true,
-        "commits": 82,
-        "contributors": 4,
-        "last_update_str": "1 weeks ago",
-        "avg_issue_resolution_time": 10589695.666666666,
-        "closed_issues_count": 1,
-        "processed_details": true,
-        "language_stats": {
-            "HTML": {
-                "bytes": 446494,
-                "percentage": 51.19
-            },
-            "Python": {
-                "bytes": 414086,
-                "percentage": 47.47
-            },
-            "Shell": {
-                "bytes": 9605,
-                "percentage": 1.1
-            },
-            "Dockerfile": {
-                "bytes": 2065,
-                "percentage": 0.24
-            }
-        },
-        "version": "v0.1.0",
-        "status": "✅ ACTIVE",
-        "momentum": {
-            "score": 0,
-            "stars_7d": 0,
-            "stars_30d": 0,
-            "trend": "stable"
-        },
-        "issue_health": {
-            "health_score": 90.0,
-            "status": "healthy",
-            "avg_response_hours": 0,
-            "stale_issues_count": 0
-        },
-        "bus_factor": {
-            "bus_factor": 2,
-            "risk_level": "moderate"
         }
     },
     {
@@ -1992,7 +1992,7 @@
         "has_issues": true,
         "commits": 62,
         "contributors": 3,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 500.5,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -2051,7 +2051,7 @@
         "has_issues": true,
         "commits": 35,
         "contributors": 4,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -2110,7 +2110,7 @@
         "has_issues": true,
         "commits": 26,
         "contributors": 2,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 8951414.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -2161,7 +2161,7 @@
         "has_issues": true,
         "commits": 544,
         "contributors": 7,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 22987383.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -2220,7 +2220,7 @@
         "has_issues": true,
         "commits": 115,
         "contributors": 2,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 34520422.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -2279,7 +2279,7 @@
         "has_issues": true,
         "commits": 83,
         "contributors": 4,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 574311.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -2323,14 +2323,14 @@
         "fork": false,
         "license": "Other",
         "default_branch": "main",
-        "open_issues_count": 1,
-        "size": 40184,
-        "last_update": "2026-12-12T00:15:42+00:00",
+        "open_issues_count": 2,
+        "size": 40294,
+        "last_update": "2026-12-22T13:55:41+00:00",
         "created_at_api": "2026-04-03T07:46:32+00:00",
         "has_issues": true,
         "commits": 472,
         "contributors": 2,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "4 days ago",
         "avg_issue_resolution_time": 7095891.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -2373,7 +2373,7 @@
             }
         },
         "version": "v0.5.25",
-        "status": "✅ ACTIVE",
+        "status": "🔥 ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -2381,9 +2381,9 @@
             "trend": "stable"
         },
         "issue_health": {
-            "health_score": 60.0,
+            "health_score": 75.0,
             "status": "moderate",
-            "avg_response_hours": 0,
+            "avg_response_hours": 0.0,
             "stale_issues_count": 1
         },
         "bus_factor": {
@@ -2413,7 +2413,7 @@
         "has_issues": true,
         "commits": 65,
         "contributors": 2,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -2464,7 +2464,7 @@
         "has_issues": true,
         "commits": 103,
         "contributors": 2,
-        "last_update_str": "9 months ago",
+        "last_update_str": "10 months ago",
         "avg_issue_resolution_time": 5609489.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -2510,7 +2510,7 @@
         "has_issues": true,
         "commits": 70,
         "contributors": 3,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -2537,7 +2537,7 @@
             }
         },
         "version": "v0.3.1",
-        "status": "🔥 ACTIVE",
+        "status": "✅ ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -2577,7 +2577,7 @@
         "has_issues": true,
         "commits": 35,
         "contributors": 3,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -2637,12 +2637,12 @@
         "fork": false,
         "license": "GNU Affero General Public License v3.0",
         "default_branch": "main",
-        "open_issues_count": 1,
-        "size": 3259,
-        "last_update": "2026-12-14T09:15:04+00:00",
+        "open_issues_count": 3,
+        "size": 3284,
+        "last_update": "2026-12-21T09:11:45+00:00",
         "created_at_api": "2024-07-06T14:59:07+00:00",
         "has_issues": true,
-        "commits": 1177,
+        "commits": 1179,
         "contributors": 6,
         "last_update_str": "5 days ago",
         "avg_issue_resolution_time": 9090345.0,
@@ -2687,93 +2687,14 @@
             "trend": "stable"
         },
         "issue_health": {
-            "health_score": 50.0,
+            "health_score": 70.0,
             "status": "moderate",
-            "avg_response_hours": 269.4,
+            "avg_response_hours": 89.8,
             "stale_issues_count": 0
         },
         "bus_factor": {
             "bus_factor": 3,
             "risk_level": "healthy"
-        }
-    },
-    {
-        "url": "https://github.com/fabriziosalmi/aimp",
-        "name": "aimp",
-        "full_name": "fabriziosalmi/aimp",
-        "description": "A serverless networking protocol designed for resilient state synchronization between autonomous agents in fragmented, low-bandwidth networks",
-        "stars": 5,
-        "forks": 1,
-        "watchers": 5,
-        "language": "Rust",
-        "archived": false,
-        "disabled": false,
-        "private": false,
-        "fork": false,
-        "license": "MIT License",
-        "default_branch": "main",
-        "open_issues_count": 4,
-        "size": 1633,
-        "last_update": "2026-12-11T11:25:40+00:00",
-        "created_at_api": "2026-03-15T00:45:12+00:00",
-        "has_issues": true,
-        "commits": 50,
-        "contributors": 3,
-        "last_update_str": "1 weeks ago",
-        "avg_issue_resolution_time": 87587.0,
-        "closed_issues_count": 1,
-        "processed_details": true,
-        "language_stats": {
-            "Rust": {
-                "bytes": 741080,
-                "percentage": 80.86
-            },
-            "Typst": {
-                "bytes": 120779,
-                "percentage": 13.18
-            },
-            "Python": {
-                "bytes": 21253,
-                "percentage": 2.32
-            },
-            "TLA": {
-                "bytes": 13558,
-                "percentage": 1.48
-            },
-            "Shell": {
-                "bytes": 12833,
-                "percentage": 1.4
-            },
-            "Makefile": {
-                "bytes": 4158,
-                "percentage": 0.45
-            },
-            "HTML": {
-                "bytes": 1820,
-                "percentage": 0.2
-            },
-            "Dockerfile": {
-                "bytes": 972,
-                "percentage": 0.11
-            }
-        },
-        "version": "v0.6.0",
-        "status": "✅ ACTIVE",
-        "momentum": {
-            "score": 0,
-            "stars_7d": 0,
-            "stars_30d": 0,
-            "trend": "stable"
-        },
-        "issue_health": {
-            "health_score": 45.0,
-            "status": "needs_attention",
-            "avg_response_hours": 2626.9,
-            "stale_issues_count": 2
-        },
-        "bus_factor": {
-            "bus_factor": 1,
-            "risk_level": "critical"
         }
     },
     {
@@ -2798,7 +2719,7 @@
         "has_issues": true,
         "commits": 26,
         "contributors": 2,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -2842,14 +2763,14 @@
         "fork": false,
         "license": "GNU Affero General Public License v3.0",
         "default_branch": "main",
-        "open_issues_count": 5,
-        "size": 1155,
-        "last_update": "2026-12-15T20:05:06+00:00",
+        "open_issues_count": 6,
+        "size": 1210,
+        "last_update": "2026-12-23T23:34:23+00:00",
         "created_at_api": "2026-07-07T11:18:17+00:00",
         "has_issues": true,
         "commits": 132,
         "contributors": 3,
-        "last_update_str": "4 days ago",
+        "last_update_str": "3 days ago",
         "avg_issue_resolution_time": 112554.42857142857,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -2900,9 +2821,9 @@
             "trend": "stable"
         },
         "issue_health": {
-            "health_score": 62.0,
-            "status": "moderate",
-            "avg_response_hours": 61.4,
+            "health_score": 85.0,
+            "status": "healthy",
+            "avg_response_hours": 15.5,
             "stale_issues_count": 3
         },
         "bus_factor": {
@@ -2978,7 +2899,7 @@
         "has_issues": true,
         "commits": 147,
         "contributors": 2,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -3008,6 +2929,85 @@
         }
     },
     {
+        "url": "https://github.com/fabriziosalmi/aimp",
+        "name": "aimp",
+        "full_name": "fabriziosalmi/aimp",
+        "description": "A serverless networking protocol designed for resilient state synchronization between autonomous agents in fragmented, low-bandwidth networks",
+        "stars": 4,
+        "forks": 1,
+        "watchers": 4,
+        "language": "Rust",
+        "archived": false,
+        "disabled": false,
+        "private": false,
+        "fork": false,
+        "license": "MIT License",
+        "default_branch": "main",
+        "open_issues_count": 4,
+        "size": 1633,
+        "last_update": "2026-12-11T11:25:40+00:00",
+        "created_at_api": "2026-03-15T00:45:12+00:00",
+        "has_issues": true,
+        "commits": 50,
+        "contributors": 3,
+        "last_update_str": "2 weeks ago",
+        "avg_issue_resolution_time": 87587.0,
+        "closed_issues_count": 1,
+        "processed_details": true,
+        "language_stats": {
+            "Rust": {
+                "bytes": 741080,
+                "percentage": 80.86
+            },
+            "Typst": {
+                "bytes": 120779,
+                "percentage": 13.18
+            },
+            "Python": {
+                "bytes": 21253,
+                "percentage": 2.32
+            },
+            "TLA": {
+                "bytes": 13558,
+                "percentage": 1.48
+            },
+            "Shell": {
+                "bytes": 12833,
+                "percentage": 1.4
+            },
+            "Makefile": {
+                "bytes": 4158,
+                "percentage": 0.45
+            },
+            "HTML": {
+                "bytes": 1820,
+                "percentage": 0.2
+            },
+            "Dockerfile": {
+                "bytes": 972,
+                "percentage": 0.11
+            }
+        },
+        "version": "v0.6.0",
+        "status": "✅ ACTIVE",
+        "momentum": {
+            "score": 0,
+            "stars_7d": 0,
+            "stars_30d": 0,
+            "trend": "stable"
+        },
+        "issue_health": {
+            "health_score": 45.0,
+            "status": "needs_attention",
+            "avg_response_hours": 2626.9,
+            "stale_issues_count": 2
+        },
+        "bus_factor": {
+            "bus_factor": 1,
+            "risk_level": "critical"
+        }
+    },
+    {
         "url": "https://github.com/fabriziosalmi/awesomeness",
         "name": "awesomeness",
         "full_name": "fabriziosalmi/awesomeness",
@@ -3029,7 +3029,7 @@
         "has_issues": true,
         "commits": 31,
         "contributors": 1,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -3069,11 +3069,11 @@
         "license": "MIT License",
         "default_branch": "main",
         "open_issues_count": 5,
-        "size": 1756,
-        "last_update": "2026-12-13T08:25:08+00:00",
+        "size": 1760,
+        "last_update": "2026-12-20T08:25:16+00:00",
         "created_at_api": "2026-05-17T12:50:50+00:00",
         "has_issues": true,
-        "commits": 60,
+        "commits": 61,
         "contributors": 2,
         "last_update_str": "6 days ago",
         "avg_issue_resolution_time": 30914.6,
@@ -3108,7 +3108,7 @@
         "issue_health": {
             "health_score": 60.0,
             "status": "moderate",
-            "avg_response_hours": 233.9,
+            "avg_response_hours": 267.5,
             "stale_issues_count": 0
         },
         "bus_factor": {
@@ -3138,7 +3138,7 @@
         "has_issues": true,
         "commits": 91,
         "contributors": 2,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -3213,7 +3213,7 @@
         "has_issues": true,
         "commits": 58,
         "contributors": 3,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -3272,7 +3272,7 @@
         "has_issues": true,
         "commits": 84,
         "contributors": 5,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 11870.25925925926,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -3310,6 +3310,57 @@
         }
     },
     {
+        "url": "https://github.com/fabriziosalmi/awesome-compliance-as-code",
+        "name": "awesome-compliance-as-code",
+        "full_name": "fabriziosalmi/awesome-compliance-as-code",
+        "description": "A curated list of open-source Compliance-as-Code specifications, policy engines, supply-chain verifiers, runtime auditors, and regulatory-to-code mappings.",
+        "stars": 3,
+        "forks": 1,
+        "watchers": 3,
+        "language": "Python",
+        "archived": false,
+        "disabled": false,
+        "private": false,
+        "fork": false,
+        "license": "Creative Commons Zero v1.0 Universal",
+        "default_branch": "main",
+        "open_issues_count": 0,
+        "size": 196,
+        "last_update": "2026-12-22T09:10:36+00:00",
+        "created_at_api": "2026-10-17T14:35:41+00:00",
+        "has_issues": true,
+        "commits": 12,
+        "contributors": 1,
+        "last_update_str": "4 days ago",
+        "avg_issue_resolution_time": 0.0,
+        "closed_issues_count": 1,
+        "processed_details": true,
+        "language_stats": {
+            "Python": {
+                "bytes": 114363,
+                "percentage": 100.0
+            }
+        },
+        "version": "v1.1.0",
+        "status": "🔥 ACTIVE",
+        "momentum": {
+            "score": 0,
+            "stars_7d": 0,
+            "stars_30d": 0,
+            "trend": "stable"
+        },
+        "issue_health": {
+            "health_score": 100,
+            "status": "healthy",
+            "avg_response_hours": 0,
+            "stale_issues_count": 0
+        },
+        "bus_factor": {
+            "bus_factor": 1,
+            "risk_level": "critical"
+        }
+    },
+    {
         "url": "https://github.com/fabriziosalmi/llm-benchmarks",
         "name": "llm-benchmarks",
         "full_name": "fabriziosalmi/llm-benchmarks",
@@ -3331,7 +3382,7 @@
         "has_issues": true,
         "commits": 32,
         "contributors": 2,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -3428,7 +3479,7 @@
         "has_issues": true,
         "commits": 336,
         "contributors": 6,
-        "last_update_str": "2 days ago",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -3463,7 +3514,7 @@
             }
         },
         "version": "v0.16.20",
-        "status": "🔥 ACTIVE",
+        "status": "✅ ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -3503,7 +3554,7 @@
         "has_issues": true,
         "commits": 23,
         "contributors": 2,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -3554,7 +3605,7 @@
         "has_issues": true,
         "commits": 234,
         "contributors": 3,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 2538072.5,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -3600,57 +3651,6 @@
         }
     },
     {
-        "url": "https://github.com/fabriziosalmi/awesome-compliance-as-code",
-        "name": "awesome-compliance-as-code",
-        "full_name": "fabriziosalmi/awesome-compliance-as-code",
-        "description": "A curated list of open-source Compliance-as-Code specifications, policy engines, supply-chain verifiers, runtime auditors, and regulatory-to-code mappings.",
-        "stars": 2,
-        "forks": 1,
-        "watchers": 2,
-        "language": "Python",
-        "archived": false,
-        "disabled": false,
-        "private": false,
-        "fork": false,
-        "license": "Creative Commons Zero v1.0 Universal",
-        "default_branch": "main",
-        "open_issues_count": 1,
-        "size": 193,
-        "last_update": "2026-12-11T11:12:35+00:00",
-        "created_at_api": "2026-10-17T14:35:41+00:00",
-        "has_issues": true,
-        "commits": 11,
-        "contributors": 1,
-        "last_update_str": "1 weeks ago",
-        "avg_issue_resolution_time": 0.0,
-        "closed_issues_count": 1,
-        "processed_details": true,
-        "language_stats": {
-            "Python": {
-                "bytes": 114363,
-                "percentage": 100.0
-            }
-        },
-        "version": "v1.1.0",
-        "status": "✅ ACTIVE",
-        "momentum": {
-            "score": 0,
-            "stars_7d": 0,
-            "stars_30d": 0,
-            "trend": "stable"
-        },
-        "issue_health": {
-            "health_score": 100,
-            "status": "healthy",
-            "avg_response_hours": 0,
-            "stale_issues_count": 0
-        },
-        "bus_factor": {
-            "bus_factor": 1,
-            "risk_level": "critical"
-        }
-    },
-    {
         "url": "https://github.com/fabriziosalmi/b2v",
         "name": "b2v",
         "full_name": "fabriziosalmi/b2v",
@@ -3672,7 +3672,7 @@
         "has_issues": true,
         "commits": 68,
         "contributors": 4,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -3735,7 +3735,7 @@
         "has_issues": true,
         "commits": 72,
         "contributors": 2,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -3786,7 +3786,7 @@
         "has_issues": true,
         "commits": 15,
         "contributors": 1,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 46501571.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -3832,7 +3832,7 @@
         "has_issues": true,
         "commits": 55,
         "contributors": 3,
-        "last_update_str": "2 months ago",
+        "last_update_str": "3 months ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -3846,10 +3846,10 @@
             "trend": "stable"
         },
         "issue_health": {
-            "health_score": 100,
-            "status": "healthy",
+            "health_score": 70.0,
+            "status": "moderate",
             "avg_response_hours": 0.0,
-            "stale_issues_count": 0
+            "stale_issues_count": 2
         },
         "bus_factor": {
             "bus_factor": 1,
@@ -3872,13 +3872,13 @@
         "license": "MIT License",
         "default_branch": "main",
         "open_issues_count": 2,
-        "size": 2529,
-        "last_update": "2026-12-19T16:05:44+00:00",
+        "size": 2585,
+        "last_update": "2026-12-26T04:24:07+00:00",
         "created_at_api": "2025-05-05T12:38:18+00:00",
         "has_issues": true,
-        "commits": 257,
+        "commits": 264,
         "contributors": 3,
-        "last_update_str": "9 hours ago",
+        "last_update_str": "20 hours ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -3929,7 +3929,7 @@
         "has_issues": true,
         "commits": 176,
         "contributors": 4,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -3988,7 +3988,7 @@
         "has_issues": true,
         "commits": 108,
         "contributors": 2,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -4043,7 +4043,7 @@
         "has_issues": true,
         "commits": 13,
         "contributors": 1,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -4098,7 +4098,7 @@
         "has_issues": true,
         "commits": 97,
         "contributors": 3,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -4153,7 +4153,7 @@
         "has_issues": true,
         "commits": 87,
         "contributors": 1,
-        "last_update_str": "5 days ago",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 362125.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -4184,7 +4184,7 @@
             }
         },
         "version": "v1.0.0",
-        "status": "🔥 ACTIVE",
+        "status": "✅ ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -4224,7 +4224,7 @@
         "has_issues": true,
         "commits": 40,
         "contributors": 4,
-        "last_update_str": "6 days ago",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -4259,7 +4259,7 @@
             }
         },
         "version": "v1.0.0",
-        "status": "🔥 ACTIVE",
+        "status": "✅ ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -4299,7 +4299,7 @@
         "has_issues": true,
         "commits": 37,
         "contributors": 4,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 42324.47777777778,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -4370,7 +4370,7 @@
         "has_issues": true,
         "commits": 38,
         "contributors": 3,
-        "last_update_str": "5 days ago",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -4385,7 +4385,7 @@
             }
         },
         "version": "v1.2.1",
-        "status": "🔥 ACTIVE",
+        "status": "✅ ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -4425,7 +4425,7 @@
         "has_issues": true,
         "commits": 67,
         "contributors": 2,
-        "last_update_str": "4 days ago",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -4456,7 +4456,7 @@
             }
         },
         "version": "v0.9.1",
-        "status": "🔥 ACTIVE",
+        "status": "✅ ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -4490,11 +4490,11 @@
         "license": "GNU Affero General Public License v3.0",
         "default_branch": "main",
         "open_issues_count": 0,
-        "size": 6651,
-        "last_update": "2026-12-19T05:04:17+00:00",
+        "size": 6794,
+        "last_update": "2026-12-26T05:04:11+00:00",
         "created_at_api": "2024-06-13T19:18:21+00:00",
         "has_issues": true,
-        "commits": 1807,
+        "commits": 1821,
         "contributors": 2,
         "last_update_str": "20 hours ago",
         "avg_issue_resolution_time": 0.0,
@@ -4547,7 +4547,7 @@
         "has_issues": true,
         "commits": 133,
         "contributors": 3,
-        "last_update_str": "7 months ago",
+        "last_update_str": "8 months ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -4593,7 +4593,7 @@
         "has_issues": true,
         "commits": 61,
         "contributors": 3,
-        "last_update_str": "3 days ago",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 34905.142857142855,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -4624,7 +4624,7 @@
             }
         },
         "version": "v0.2.1",
-        "status": "🔥 ACTIVE",
+        "status": "✅ ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -4664,7 +4664,7 @@
         "has_issues": true,
         "commits": 4,
         "contributors": 1,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -4719,7 +4719,7 @@
         "has_issues": true,
         "commits": 118,
         "contributors": 3,
-        "last_update_str": "yesterday",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 425384.5,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -4746,7 +4746,7 @@
             }
         },
         "version": "v0.4.3",
-        "status": "🔥 ACTIVE",
+        "status": "✅ ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -4780,13 +4780,13 @@
         "license": "MIT License",
         "default_branch": "main",
         "open_issues_count": 5,
-        "size": 515,
-        "last_update": "2026-12-12T00:15:59+00:00",
+        "size": 516,
+        "last_update": "2026-12-20T18:28:48+00:00",
         "created_at_api": "2026-05-07T10:04:09+00:00",
         "has_issues": true,
-        "commits": 50,
+        "commits": 51,
         "contributors": 3,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "6 days ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -4825,7 +4825,7 @@
             }
         },
         "version": "v0.9.2",
-        "status": "✅ ACTIVE",
+        "status": "🔥 ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -4865,7 +4865,7 @@
         "has_issues": true,
         "commits": 206,
         "contributors": 4,
-        "last_update_str": "3 days ago",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -4896,7 +4896,7 @@
             }
         },
         "version": "v3.0.1",
-        "status": "🔥 ACTIVE",
+        "status": "✅ ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -4929,9 +4929,9 @@
         "fork": false,
         "license": "MIT License",
         "default_branch": "main",
-        "open_issues_count": 31,
-        "size": 7121,
-        "last_update": "2026-12-19T16:22:11+00:00",
+        "open_issues_count": 35,
+        "size": 7393,
+        "last_update": "2026-12-26T16:22:11+00:00",
         "created_at_api": "2026-07-18T21:00:40+00:00",
         "has_issues": true,
         "commits": 291,
@@ -4975,10 +4975,10 @@
             "trend": "stable"
         },
         "issue_health": {
-            "health_score": 52.0,
+            "health_score": 75.0,
             "status": "moderate",
-            "avg_response_hours": 227.1,
-            "stale_issues_count": 8
+            "avg_response_hours": 126.5,
+            "stale_issues_count": 5
         },
         "bus_factor": {
             "bus_factor": 1,
@@ -5007,7 +5007,7 @@
         "has_issues": true,
         "commits": 248,
         "contributors": 2,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 4128556.888888889,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -5063,49 +5063,49 @@
         "fork": false,
         "license": "MIT License",
         "default_branch": "main",
-        "open_issues_count": 1,
-        "size": 5137,
-        "last_update": "2026-12-19T23:25:48+00:00",
+        "open_issues_count": 6,
+        "size": 6918,
+        "last_update": "2026-12-27T01:04:41+00:00",
         "created_at_api": "2026-12-14T17:03:02+00:00",
         "has_issues": true,
-        "commits": 81,
+        "commits": 138,
         "contributors": 1,
-        "last_update_str": "1 hours ago",
+        "last_update_str": "11 minutes ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
         "language_stats": {
             "Rust": {
-                "bytes": 4629555,
-                "percentage": 65.3
+                "bytes": 5334784,
+                "percentage": 65.76
             },
             "TypeScript": {
-                "bytes": 880282,
-                "percentage": 12.42
+                "bytes": 964771,
+                "percentage": 11.89
             },
             "Shell": {
-                "bytes": 693982,
-                "percentage": 9.79
+                "bytes": 890085,
+                "percentage": 10.97
             },
             "Python": {
-                "bytes": 472441,
-                "percentage": 6.66
+                "bytes": 491208,
+                "percentage": 6.05
             },
             "JavaScript": {
-                "bytes": 376124,
-                "percentage": 5.31
+                "bytes": 387217,
+                "percentage": 4.77
             },
             "CSS": {
-                "bytes": 25396,
-                "percentage": 0.36
+                "bytes": 25693,
+                "percentage": 0.32
+            },
+            "PLpgSQL": {
+                "bytes": 11524,
+                "percentage": 0.14
             },
             "Dockerfile": {
                 "bytes": 5351,
-                "percentage": 0.08
-            },
-            "PLpgSQL": {
-                "bytes": 4545,
-                "percentage": 0.06
+                "percentage": 0.07
             },
             "Go Template": {
                 "bytes": 1546,
@@ -5116,7 +5116,7 @@
                 "percentage": 0.01
             }
         },
-        "version": "v2.7.2",
+        "version": "v4.0.0",
         "status": "🔥 ACTIVE",
         "momentum": {
             "score": 0,
@@ -5127,58 +5127,7 @@
         "issue_health": {
             "health_score": 100,
             "status": "healthy",
-            "avg_response_hours": 0,
-            "stale_issues_count": 0
-        },
-        "bus_factor": {
-            "bus_factor": 1,
-            "risk_level": "critical"
-        }
-    },
-    {
-        "url": "https://github.com/fabriziosalmi/seriously-models-verified",
-        "name": "seriously-models-verified",
-        "full_name": "fabriziosalmi/seriously-models-verified",
-        "description": "Source-verified audit of frontier LLM benchmark reporting (2021-2026): every number is a verbatim quote on a pinned primary source page",
-        "stars": 1,
-        "forks": 0,
-        "watchers": 1,
-        "language": "Python",
-        "archived": false,
-        "disabled": false,
-        "private": false,
-        "fork": false,
-        "license": "MIT License",
-        "default_branch": "main",
-        "open_issues_count": 0,
-        "size": 2888,
-        "last_update": "2026-12-11T11:34:41+00:00",
-        "created_at_api": "2026-10-20T21:30:02+00:00",
-        "has_issues": true,
-        "commits": 2,
-        "contributors": 1,
-        "last_update_str": "1 weeks ago",
-        "avg_issue_resolution_time": 0.0,
-        "closed_issues_count": 1,
-        "processed_details": true,
-        "language_stats": {
-            "Python": {
-                "bytes": 118484,
-                "percentage": 100.0
-            }
-        },
-        "version": null,
-        "status": "✅ ACTIVE",
-        "momentum": {
-            "score": 0,
-            "stars_7d": 0,
-            "stars_30d": 0,
-            "trend": "stable"
-        },
-        "issue_health": {
-            "health_score": 100,
-            "status": "healthy",
-            "avg_response_hours": 0,
+            "avg_response_hours": 45.8,
             "stale_issues_count": 0
         },
         "bus_factor": {
@@ -5208,7 +5157,7 @@
         "has_issues": true,
         "commits": 33,
         "contributors": 1,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -5256,15 +5205,15 @@
         "fork": false,
         "license": "MIT License",
         "default_branch": "main",
-        "open_issues_count": 6,
-        "size": 26201,
-        "last_update": "2026-12-14T09:41:37+00:00",
+        "open_issues_count": 5,
+        "size": 26248,
+        "last_update": "2026-12-22T09:08:19+00:00",
         "created_at_api": "2026-02-22T10:05:20+00:00",
         "has_issues": true,
-        "commits": 145,
+        "commits": 146,
         "contributors": 3,
-        "last_update_str": "5 days ago",
-        "avg_issue_resolution_time": 956954.2857142857,
+        "last_update_str": "4 days ago",
+        "avg_issue_resolution_time": 1568104.375,
         "closed_issues_count": 1,
         "processed_details": true,
         "language_stats": {
@@ -5290,9 +5239,68 @@
             "trend": "stable"
         },
         "issue_health": {
-            "health_score": 60.0,
-            "status": "moderate",
-            "avg_response_hours": 477.6,
+            "health_score": 100,
+            "status": "healthy",
+            "avg_response_hours": 0.0,
+            "stale_issues_count": 0
+        },
+        "bus_factor": {
+            "bus_factor": 1,
+            "risk_level": "critical"
+        }
+    },
+    {
+        "url": "https://github.com/fabriziosalmi/space23",
+        "name": "space23",
+        "full_name": "fabriziosalmi/space23",
+        "description": "Music-driven vertical shoot-'em-up that runs in your browser. Godot 4 + WebAssembly, deployed to GitHub Pages.",
+        "stars": 1,
+        "forks": 1,
+        "watchers": 1,
+        "language": "GDScript",
+        "archived": false,
+        "disabled": false,
+        "private": false,
+        "fork": false,
+        "license": "MIT License",
+        "default_branch": "main",
+        "open_issues_count": 1,
+        "size": 61734,
+        "last_update": "2026-12-14T09:41:57+00:00",
+        "created_at_api": "2026-05-07T22:55:12+00:00",
+        "has_issues": true,
+        "commits": 104,
+        "contributors": 2,
+        "last_update_str": "1 weeks ago",
+        "avg_issue_resolution_time": 169823.0,
+        "closed_issues_count": 1,
+        "processed_details": true,
+        "language_stats": {
+            "GDScript": {
+                "bytes": 236479,
+                "percentage": 87.87
+            },
+            "GDShader": {
+                "bytes": 16813,
+                "percentage": 6.25
+            },
+            "JavaScript": {
+                "bytes": 15822,
+                "percentage": 5.88
+            }
+        },
+        "version": "v0.6.1",
+        "status": "✅ ACTIVE",
+        "momentum": {
+            "score": 0,
+            "stars_7d": 0,
+            "stars_30d": 0,
+            "trend": "stable"
+        },
+        "issue_health": {
+            "health_score": 100,
+            "status": "healthy",
+            "avg_response_hours": 0,
             "stale_issues_count": 0
         },
         "bus_factor": {
@@ -5414,7 +5422,7 @@
         "has_issues": false,
         "commits": 1410,
         "contributors": 84,
-        "last_update_str": "1 months ago",
+        "last_update_str": "2 months ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 0,
         "processed_details": true,
@@ -5489,7 +5497,7 @@
         "has_issues": true,
         "commits": 65,
         "contributors": 1,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -5546,13 +5554,13 @@
         "license": "Apache License 2.0",
         "default_branch": "main",
         "open_issues_count": 6,
-        "size": 2745,
-        "last_update": "2026-12-11T21:45:17+00:00",
+        "size": 2751,
+        "last_update": "2026-12-20T18:52:41+00:00",
         "created_at_api": "2026-06-15T16:53:49+00:00",
         "has_issues": true,
-        "commits": 93,
+        "commits": 95,
         "contributors": 1,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "6 days ago",
         "avg_issue_resolution_time": 3805027.3846153845,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -5575,7 +5583,7 @@
             }
         },
         "version": "v1.8.1",
-        "status": "✅ ACTIVE",
+        "status": "🔥 ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -5615,7 +5623,7 @@
         "has_issues": true,
         "commits": 11,
         "contributors": 1,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -5674,7 +5682,7 @@
         "has_issues": true,
         "commits": 12,
         "contributors": 2,
-        "last_update_str": "3 days ago",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -5689,7 +5697,7 @@
             }
         },
         "version": "v0.1.0",
-        "status": "🔥 ACTIVE",
+        "status": "✅ ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -5729,7 +5737,7 @@
         "has_issues": true,
         "commits": 100,
         "contributors": 2,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -5756,7 +5764,7 @@
             }
         },
         "version": "v7.5.4",
-        "status": "🔥 ACTIVE",
+        "status": "✅ ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -5796,7 +5804,7 @@
         "has_issues": false,
         "commits": 24,
         "contributors": 7,
-        "last_update_str": "1 months ago",
+        "last_update_str": "2 months ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 0,
         "processed_details": true,
@@ -5934,7 +5942,7 @@
         "has_issues": false,
         "commits": 4459,
         "contributors": 357,
-        "last_update_str": "5 days ago",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 0,
         "processed_details": true,
@@ -6017,7 +6025,7 @@
         "has_issues": false,
         "commits": 840,
         "contributors": 165,
-        "last_update_str": "5 days ago",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 0,
         "processed_details": true,
@@ -6076,7 +6084,7 @@
         "has_issues": false,
         "commits": 46,
         "contributors": 21,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 0,
         "processed_details": true,
@@ -6125,8 +6133,8 @@
         "license": "Apache License 2.0",
         "default_branch": "master",
         "open_issues_count": 0,
-        "size": 1313,
-        "last_update": "2026-12-13T14:01:45+00:00",
+        "size": 1338,
+        "last_update": "2026-12-20T09:22:15+00:00",
         "created_at_api": "2026-12-13T14:01:42+00:00",
         "has_issues": false,
         "commits": 451,
@@ -6176,28 +6184,28 @@
         "license": "MIT License",
         "default_branch": "main",
         "open_issues_count": 10,
-        "size": 4765,
-        "last_update": "2026-12-11T18:48:49+00:00",
+        "size": 4767,
+        "last_update": "2026-12-24T11:37:39+00:00",
         "created_at_api": "2025-07-01T16:42:56+00:00",
         "has_issues": true,
-        "commits": 160,
+        "commits": 161,
         "contributors": 2,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 days ago",
         "avg_issue_resolution_time": 184529.5,
         "closed_issues_count": 1,
         "processed_details": true,
         "language_stats": {
             "HTML": {
                 "bytes": 575608,
-                "percentage": 36.94
+                "percentage": 36.93
             },
             "MDX": {
                 "bytes": 413891,
-                "percentage": 26.56
+                "percentage": 26.55
             },
             "TypeScript": {
-                "bytes": 208600,
-                "percentage": 13.39
+                "bytes": 209174,
+                "percentage": 13.42
             },
             "Astro": {
                 "bytes": 188088,
@@ -6217,7 +6225,7 @@
             }
         },
         "version": "v1.7.1",
-        "status": "✅ ACTIVE",
+        "status": "🔥 ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -6225,10 +6233,10 @@
             "trend": "stable"
         },
         "issue_health": {
-            "health_score": 60.0,
-            "status": "moderate",
+            "health_score": 33.0,
+            "status": "needs_attention",
             "avg_response_hours": 179.8,
-            "stale_issues_count": 0
+            "stale_issues_count": 9
         },
         "bus_factor": {
             "bus_factor": 1,
@@ -6257,7 +6265,7 @@
         "has_issues": false,
         "commits": 75,
         "contributors": 1,
-        "last_update_str": "6 days ago",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 0,
         "processed_details": true,
@@ -6326,13 +6334,13 @@
         "license": "Apache License 2.0",
         "default_branch": "master",
         "open_issues_count": 0,
-        "size": 11981,
-        "last_update": "2026-12-13T10:09:09+00:00",
+        "size": 11978,
+        "last_update": "2026-12-22T15:02:25+00:00",
         "created_at_api": "2026-12-13T10:09:06+00:00",
         "has_issues": false,
         "commits": 341,
         "contributors": 39,
-        "last_update_str": "6 days ago",
+        "last_update_str": "4 days ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 0,
         "processed_details": true,
@@ -6395,7 +6403,7 @@
         "has_issues": true,
         "commits": 11,
         "contributors": 1,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -6454,7 +6462,7 @@
         "has_issues": false,
         "commits": 5812,
         "contributors": 175,
-        "last_update_str": "6 days ago",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 0,
         "processed_details": true,
@@ -6509,7 +6517,7 @@
         "has_issues": true,
         "commits": 21,
         "contributors": 1,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -6528,7 +6536,7 @@
             }
         },
         "version": "v0.1.2",
-        "status": "🔥 ACTIVE",
+        "status": "✅ ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -6568,7 +6576,7 @@
         "has_issues": false,
         "commits": 3672,
         "contributors": 353,
-        "last_update_str": "5 days ago",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 0,
         "processed_details": true,
@@ -6637,19 +6645,19 @@
         "license": "MIT License",
         "default_branch": "main",
         "open_issues_count": 0,
-        "size": 556,
-        "last_update": "2026-12-19T22:33:43+00:00",
+        "size": 592,
+        "last_update": "2026-12-20T20:02:39+00:00",
         "created_at_api": "2026-12-14T19:43:38+00:00",
         "has_issues": true,
-        "commits": 7,
+        "commits": 8,
         "contributors": 1,
-        "last_update_str": "2 hours ago",
+        "last_update_str": "6 days ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
         "language_stats": {
             "Go": {
-                "bytes": 1179320,
+                "bytes": 1180970,
                 "percentage": 99.81
             },
             "Makefile": {
@@ -6661,7 +6669,7 @@
                 "percentage": 0.06
             }
         },
-        "version": "v1.4.7",
+        "version": "v1.4.8",
         "status": "🔥 ACTIVE",
         "momentum": {
             "score": 0,
@@ -6695,14 +6703,14 @@
         "fork": false,
         "license": "MIT License",
         "default_branch": "main",
-        "open_issues_count": 0,
+        "open_issues_count": 1,
         "size": 243608,
         "last_update": "2026-12-14T19:59:52+00:00",
         "created_at_api": "2026-09-01T18:31:00+00:00",
         "has_issues": true,
         "commits": 302,
         "contributors": 2,
-        "last_update_str": "5 days ago",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 3156.3333333333335,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -6729,7 +6737,7 @@
             }
         },
         "version": "v1.19.1",
-        "status": "🔥 ACTIVE",
+        "status": "✅ ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -6769,7 +6777,7 @@
         "has_issues": true,
         "commits": 18,
         "contributors": 1,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -6820,7 +6828,7 @@
         "has_issues": false,
         "commits": 1875,
         "contributors": 40,
-        "last_update_str": "6 days ago",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 0,
         "processed_details": true,
@@ -6891,7 +6899,7 @@
         "has_issues": true,
         "commits": 27,
         "contributors": 2,
-        "last_update_str": "2 days ago",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 9647.5,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -6922,7 +6930,7 @@
             }
         },
         "version": "demo-video",
-        "status": "🔥 ACTIVE",
+        "status": "✅ ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -6962,7 +6970,7 @@
         "has_issues": true,
         "commits": 1,
         "contributors": 1,
-        "last_update_str": "5 days ago",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 0,
         "processed_details": true,
@@ -6977,7 +6985,7 @@
             }
         },
         "version": null,
-        "status": "🔥 ACTIVE",
+        "status": "✅ ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -7017,7 +7025,7 @@
         "has_issues": true,
         "commits": 22,
         "contributors": 3,
-        "last_update_str": "5 days ago",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 169759.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -7032,7 +7040,7 @@
             }
         },
         "version": "v1.0.0",
-        "status": "🔥 ACTIVE",
+        "status": "✅ ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -7072,7 +7080,7 @@
         "has_issues": true,
         "commits": 2,
         "contributors": 1,
-        "last_update_str": "2 weeks ago",
+        "last_update_str": "3 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -7118,7 +7126,7 @@
         "has_issues": true,
         "commits": 5,
         "contributors": 2,
-        "last_update_str": "2 weeks ago",
+        "last_update_str": "3 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -7169,7 +7177,7 @@
         "has_issues": true,
         "commits": 38,
         "contributors": 2,
-        "last_update_str": "2 weeks ago",
+        "last_update_str": "3 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -7181,6 +7189,57 @@
         },
         "version": null,
         "status": "✅ ACTIVE",
+        "momentum": {
+            "score": 0,
+            "stars_7d": 0,
+            "stars_30d": 0,
+            "trend": "stable"
+        },
+        "issue_health": {
+            "health_score": 100,
+            "status": "healthy",
+            "avg_response_hours": 0,
+            "stale_issues_count": 0
+        },
+        "bus_factor": {
+            "bus_factor": 1,
+            "risk_level": "critical"
+        }
+    },
+    {
+        "url": "https://github.com/fabriziosalmi/homebrew-ipvp",
+        "name": "homebrew-ipvp",
+        "full_name": "fabriziosalmi/homebrew-ipvp",
+        "description": "Homebrew tap for ipvp: decentralized dual-stack naming with Ed25519-pinned TLS 1.3 and QUIC",
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "language": "Ruby",
+        "archived": false,
+        "disabled": false,
+        "private": false,
+        "fork": false,
+        "license": "MIT License",
+        "default_branch": "main",
+        "open_issues_count": 0,
+        "size": 13,
+        "last_update": "2026-12-26T15:38:18+00:00",
+        "created_at_api": "2026-12-23T08:58:07+00:00",
+        "has_issues": true,
+        "commits": 8,
+        "contributors": 1,
+        "last_update_str": "9 hours ago",
+        "avg_issue_resolution_time": 0.0,
+        "closed_issues_count": 0,
+        "processed_details": true,
+        "language_stats": {
+            "Ruby": {
+                "bytes": 1185,
+                "percentage": 100.0
+            }
+        },
+        "version": null,
+        "status": "🔥 ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -7220,7 +7279,7 @@
         "has_issues": true,
         "commits": 8,
         "contributors": 2,
-        "last_update_str": "yesterday",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 0,
         "processed_details": true,
@@ -7231,7 +7290,7 @@
             }
         },
         "version": null,
-        "status": "🔥 ACTIVE",
+        "status": "✅ ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -7271,7 +7330,7 @@
         "has_issues": true,
         "commits": 33,
         "contributors": 2,
-        "last_update_str": "6 days ago",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -7282,7 +7341,7 @@
             }
         },
         "version": null,
-        "status": "🔥 ACTIVE",
+        "status": "✅ ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -7322,7 +7381,7 @@
         "has_issues": true,
         "commits": 16,
         "contributors": 1,
-        "last_update_str": "2 weeks ago",
+        "last_update_str": "3 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -7373,7 +7432,7 @@
         "has_issues": true,
         "commits": 10,
         "contributors": 2,
-        "last_update_str": "5 days ago",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -7392,6 +7451,61 @@
             }
         },
         "version": null,
+        "status": "✅ ACTIVE",
+        "momentum": {
+            "score": 0,
+            "stars_7d": 0,
+            "stars_30d": 0,
+            "trend": "stable"
+        },
+        "issue_health": {
+            "health_score": 100,
+            "status": "healthy",
+            "avg_response_hours": 0,
+            "stale_issues_count": 0
+        },
+        "bus_factor": {
+            "bus_factor": 1,
+            "risk_level": "critical"
+        }
+    },
+    {
+        "url": "https://github.com/fabriziosalmi/ipvp",
+        "name": "ipvp",
+        "full_name": "fabriziosalmi/ipvp",
+        "description": "Decentralized dual-stack (IPv4/IPv6 + port) naming and transport protocol with offline AES-256-GCM admission, Ed25519 delegation, Kademlia routing, and mandatory TLS 1.3 / QUIC public-key pinning.",
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "language": "Go",
+        "archived": false,
+        "disabled": false,
+        "private": false,
+        "fork": false,
+        "license": "MIT License",
+        "default_branch": "main",
+        "open_issues_count": 0,
+        "size": 286,
+        "last_update": "2026-12-26T16:27:59+00:00",
+        "created_at_api": "2026-12-20T22:26:13+00:00",
+        "has_issues": true,
+        "commits": 31,
+        "contributors": 1,
+        "last_update_str": "8 hours ago",
+        "avg_issue_resolution_time": 0.0,
+        "closed_issues_count": 1,
+        "processed_details": true,
+        "language_stats": {
+            "Go": {
+                "bytes": 372572,
+                "percentage": 90.96
+            },
+            "Python": {
+                "bytes": 37010,
+                "percentage": 9.04
+            }
+        },
+        "version": "v0.10.0",
         "status": "🔥 ACTIVE",
         "momentum": {
             "score": 0,
@@ -7432,7 +7546,7 @@
         "has_issues": true,
         "commits": 1,
         "contributors": 1,
-        "last_update_str": "5 days ago",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 0,
         "processed_details": true,
@@ -7443,7 +7557,7 @@
             }
         },
         "version": null,
-        "status": "🔥 ACTIVE",
+        "status": "✅ ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -7483,7 +7597,7 @@
         "has_issues": true,
         "commits": 1,
         "contributors": 1,
-        "last_update_str": "5 days ago",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 0,
         "processed_details": true,
@@ -7498,7 +7612,7 @@
             }
         },
         "version": null,
-        "status": "🔥 ACTIVE",
+        "status": "✅ ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -7532,13 +7646,13 @@
         "license": "Apache License 2.0",
         "default_branch": "main",
         "open_issues_count": 0,
-        "size": 1084,
-        "last_update": "2026-12-15T15:10:49+00:00",
+        "size": 1086,
+        "last_update": "2026-12-20T18:28:30+00:00",
         "created_at_api": "2026-11-17T12:18:11+00:00",
         "has_issues": true,
-        "commits": 199,
+        "commits": 200,
         "contributors": 2,
-        "last_update_str": "4 days ago",
+        "last_update_str": "6 days ago",
         "avg_issue_resolution_time": 4846.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -7612,38 +7726,38 @@
         "disabled": false,
         "private": false,
         "fork": false,
-        "license": "Other",
+        "license": "Apache License 2.0",
         "default_branch": "main",
-        "open_issues_count": 3,
-        "size": 328,
-        "last_update": "2026-12-16T18:14:45+00:00",
+        "open_issues_count": 0,
+        "size": 1061,
+        "last_update": "2026-12-27T01:06:08+00:00",
         "created_at_api": "2026-12-09T12:07:33+00:00",
         "has_issues": true,
-        "commits": 3,
-        "contributors": 1,
-        "last_update_str": "3 days ago",
+        "commits": 33,
+        "contributors": 3,
+        "last_update_str": "8 minutes ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
         "language_stats": {
             "Rust": {
-                "bytes": 408355,
-                "percentage": 84.15
+                "bytes": 797917,
+                "percentage": 90.45
             },
             "Python": {
-                "bytes": 74225,
-                "percentage": 15.3
+                "bytes": 80644,
+                "percentage": 9.14
             },
             "Dockerfile": {
-                "bytes": 1619,
-                "percentage": 0.33
+                "bytes": 2546,
+                "percentage": 0.29
             },
             "Ruby": {
                 "bytes": 1065,
-                "percentage": 0.22
+                "percentage": 0.12
             }
         },
-        "version": "v1.0.0",
+        "version": "v1.3.0",
         "status": "🔥 ACTIVE",
         "momentum": {
             "score": 0,
@@ -7654,7 +7768,7 @@
         "issue_health": {
             "health_score": 100,
             "status": "healthy",
-            "avg_response_hours": 0.0,
+            "avg_response_hours": 0,
             "stale_issues_count": 0
         },
         "bus_factor": {
@@ -7678,11 +7792,11 @@
         "license": "MIT License",
         "default_branch": "main",
         "open_issues_count": 0,
-        "size": 978,
-        "last_update": "2026-12-13T17:52:11+00:00",
+        "size": 981,
+        "last_update": "2026-12-20T19:19:19+00:00",
         "created_at_api": "2026-03-30T19:15:44+00:00",
         "has_issues": true,
-        "commits": 30,
+        "commits": 31,
         "contributors": 3,
         "last_update_str": "6 days ago",
         "avg_issue_resolution_time": 0.0,
@@ -7734,6 +7848,65 @@
         }
     },
     {
+        "url": "https://github.com/fabriziosalmi/machina",
+        "name": "machina",
+        "full_name": "fabriziosalmi/machina",
+        "description": "The open-source Python framework for building AI agents specialized in industrial maintenance.",
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "language": "Python",
+        "archived": false,
+        "disabled": false,
+        "private": false,
+        "fork": true,
+        "license": "Apache License 2.0",
+        "default_branch": "main",
+        "open_issues_count": 0,
+        "size": 64828,
+        "last_update": "2026-12-20T11:27:23+00:00",
+        "created_at_api": "2026-12-20T11:27:15+00:00",
+        "has_issues": false,
+        "commits": 718,
+        "contributors": 3,
+        "last_update_str": "6 days ago",
+        "avg_issue_resolution_time": 0.0,
+        "closed_issues_count": 0,
+        "processed_details": true,
+        "language_stats": {
+            "Python": {
+                "bytes": 4276099,
+                "percentage": 99.86
+            },
+            "Dockerfile": {
+                "bytes": 4660,
+                "percentage": 0.11
+            },
+            "Makefile": {
+                "bytes": 1376,
+                "percentage": 0.03
+            }
+        },
+        "version": "v0.4.0",
+        "status": "🍴 FORK",
+        "momentum": {
+            "score": 0,
+            "stars_7d": 0,
+            "stars_30d": 0,
+            "trend": "stable"
+        },
+        "issue_health": {
+            "health_score": 100,
+            "status": "healthy",
+            "avg_response_hours": 0,
+            "stale_issues_count": 0
+        },
+        "bus_factor": {
+            "bus_factor": 1,
+            "risk_level": "critical"
+        }
+    },
+    {
         "url": "https://github.com/fabriziosalmi/midicam",
         "name": "midicam",
         "full_name": "fabriziosalmi/midicam",
@@ -7755,7 +7928,7 @@
         "has_issues": true,
         "commits": 3,
         "contributors": 1,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -7806,7 +7979,7 @@
         "has_issues": true,
         "commits": 53,
         "contributors": 3,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -7865,7 +8038,7 @@
         "has_issues": true,
         "commits": 46,
         "contributors": 6,
-        "last_update_str": "5 days ago",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 169984.5,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -7876,7 +8049,7 @@
             }
         },
         "version": "v0.4.0",
-        "status": "🔥 ACTIVE",
+        "status": "✅ ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -7916,7 +8089,7 @@
         "has_issues": true,
         "commits": 38,
         "contributors": 3,
-        "last_update_str": "3 days ago",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -7955,7 +8128,7 @@
             }
         },
         "version": "v0.3.0",
-        "status": "🔥 ACTIVE",
+        "status": "✅ ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -7995,7 +8168,7 @@
         "has_issues": false,
         "commits": 3291,
         "contributors": 323,
-        "last_update_str": "3 days ago",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 0,
         "processed_details": true,
@@ -8086,7 +8259,7 @@
         "has_issues": true,
         "commits": 4,
         "contributors": 1,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -8141,7 +8314,7 @@
         "has_issues": true,
         "commits": 59,
         "contributors": 3,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -8202,12 +8375,12 @@
         "license": "MIT License",
         "default_branch": "main",
         "open_issues_count": 0,
-        "size": 1412,
-        "last_update": "2026-12-14T14:03:21+00:00",
+        "size": 1461,
+        "last_update": "2026-12-21T04:29:34+00:00",
         "created_at_api": "2026-12-14T14:03:14+00:00",
         "has_issues": true,
-        "commits": 1,
-        "contributors": 1,
+        "commits": 2,
+        "contributors": 2,
         "last_update_str": "5 days ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 0,
@@ -8259,7 +8432,7 @@
         "has_issues": false,
         "commits": 144,
         "contributors": 20,
-        "last_update_str": "6 days ago",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 0,
         "processed_details": true,
@@ -8334,7 +8507,7 @@
         "has_issues": false,
         "commits": 174719,
         "contributors": 3348,
-        "last_update_str": "3 days ago",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 0,
         "processed_details": true,
@@ -8458,41 +8631,41 @@
         "fork": false,
         "license": "GNU Affero General Public License v3.0",
         "default_branch": "main",
-        "open_issues_count": 4,
-        "size": 1393,
-        "last_update": "2026-12-11T21:45:09+00:00",
+        "open_issues_count": 6,
+        "size": 1555,
+        "last_update": "2026-12-26T12:12:07+00:00",
         "created_at_api": "2026-09-05T15:29:05+00:00",
         "has_issues": true,
-        "commits": 203,
+        "commits": 206,
         "contributors": 2,
-        "last_update_str": "1 weeks ago",
-        "avg_issue_resolution_time": 8186.0,
+        "last_update_str": "13 hours ago",
+        "avg_issue_resolution_time": 22018.5,
         "closed_issues_count": 1,
         "processed_details": true,
         "language_stats": {
             "Python": {
-                "bytes": 1021949,
-                "percentage": 87.61
+                "bytes": 1092563,
+                "percentage": 88.32
             },
             "HTML": {
-                "bytes": 84286,
-                "percentage": 7.23
+                "bytes": 84218,
+                "percentage": 6.81
             },
             "CSS": {
                 "bytes": 50946,
-                "percentage": 4.37
+                "percentage": 4.12
             },
             "JavaScript": {
                 "bytes": 6705,
-                "percentage": 0.57
+                "percentage": 0.54
             },
             "Dockerfile": {
                 "bytes": 2599,
-                "percentage": 0.22
+                "percentage": 0.21
             }
         },
-        "version": "v0.1.8",
-        "status": "✅ ACTIVE",
+        "version": "v0.1.11",
+        "status": "🔥 ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -8502,7 +8675,7 @@
         "issue_health": {
             "health_score": 100,
             "status": "healthy",
-            "avg_response_hours": 0,
+            "avg_response_hours": 0.0,
             "stale_issues_count": 0
         },
         "bus_factor": {
@@ -8526,13 +8699,13 @@
         "license": "MIT License",
         "default_branch": "main",
         "open_issues_count": 5,
-        "size": 2425,
-        "last_update": "2026-12-14T10:21:40+00:00",
+        "size": 2428,
+        "last_update": "2026-12-20T18:46:30+00:00",
         "created_at_api": "2026-10-25T09:00:53+00:00",
         "has_issues": true,
-        "commits": 42,
+        "commits": 43,
         "contributors": 3,
-        "last_update_str": "5 days ago",
+        "last_update_str": "6 days ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -8569,7 +8742,58 @@
         "issue_health": {
             "health_score": 60.0,
             "status": "moderate",
-            "avg_response_hours": 326.5,
+            "avg_response_hours": 639.0,
+            "stale_issues_count": 0
+        },
+        "bus_factor": {
+            "bus_factor": 1,
+            "risk_level": "critical"
+        }
+    },
+    {
+        "url": "https://github.com/fabriziosalmi/seriously-models-verified",
+        "name": "seriously-models-verified",
+        "full_name": "fabriziosalmi/seriously-models-verified",
+        "description": "Source-verified audit of frontier LLM benchmark reporting (2021-2026): every number is a verbatim quote on a pinned primary source page",
+        "stars": 0,
+        "forks": 0,
+        "watchers": 0,
+        "language": "Python",
+        "archived": false,
+        "disabled": false,
+        "private": false,
+        "fork": false,
+        "license": "MIT License",
+        "default_branch": "main",
+        "open_issues_count": 0,
+        "size": 2888,
+        "last_update": "2026-12-11T11:34:41+00:00",
+        "created_at_api": "2026-10-20T21:30:02+00:00",
+        "has_issues": true,
+        "commits": 2,
+        "contributors": 1,
+        "last_update_str": "2 weeks ago",
+        "avg_issue_resolution_time": 0.0,
+        "closed_issues_count": 1,
+        "processed_details": true,
+        "language_stats": {
+            "Python": {
+                "bytes": 118484,
+                "percentage": 100.0
+            }
+        },
+        "version": null,
+        "status": "✅ ACTIVE",
+        "momentum": {
+            "score": 0,
+            "stars_7d": 0,
+            "stars_30d": 0,
+            "trend": "stable"
+        },
+        "issue_health": {
+            "health_score": 100,
+            "status": "healthy",
+            "avg_response_hours": 0,
             "stale_issues_count": 0
         },
         "bus_factor": {
@@ -8594,7 +8818,7 @@
         "default_branch": "main",
         "open_issues_count": 4,
         "size": 4648,
-        "last_update": "2026-12-18T09:34:38+00:00",
+        "last_update": "2026-12-25T09:34:19+00:00",
         "created_at_api": "2026-12-11T08:16:28+00:00",
         "has_issues": true,
         "commits": 2,
@@ -8637,65 +8861,6 @@
             "health_score": 100,
             "status": "healthy",
             "avg_response_hours": 0.0,
-            "stale_issues_count": 0
-        },
-        "bus_factor": {
-            "bus_factor": 1,
-            "risk_level": "critical"
-        }
-    },
-    {
-        "url": "https://github.com/fabriziosalmi/space23",
-        "name": "space23",
-        "full_name": "fabriziosalmi/space23",
-        "description": "Music-driven vertical shoot-'em-up that runs in your browser. Godot 4 + WebAssembly, deployed to GitHub Pages.",
-        "stars": 0,
-        "forks": 1,
-        "watchers": 0,
-        "language": "GDScript",
-        "archived": false,
-        "disabled": false,
-        "private": false,
-        "fork": false,
-        "license": "MIT License",
-        "default_branch": "main",
-        "open_issues_count": 1,
-        "size": 61734,
-        "last_update": "2026-12-14T09:41:57+00:00",
-        "created_at_api": "2026-05-07T22:55:12+00:00",
-        "has_issues": true,
-        "commits": 104,
-        "contributors": 2,
-        "last_update_str": "5 days ago",
-        "avg_issue_resolution_time": 169823.0,
-        "closed_issues_count": 1,
-        "processed_details": true,
-        "language_stats": {
-            "GDScript": {
-                "bytes": 236479,
-                "percentage": 87.87
-            },
-            "GDShader": {
-                "bytes": 16813,
-                "percentage": 6.25
-            },
-            "JavaScript": {
-                "bytes": 15822,
-                "percentage": 5.88
-            }
-        },
-        "version": "v0.6.1",
-        "status": "🔥 ACTIVE",
-        "momentum": {
-            "score": 0,
-            "stars_7d": 0,
-            "stars_30d": 0,
-            "trend": "stable"
-        },
-        "issue_health": {
-            "health_score": 100,
-            "status": "healthy",
-            "avg_response_hours": 0,
             "stale_issues_count": 0
         },
         "bus_factor": {
@@ -8771,7 +8936,7 @@
         "has_issues": false,
         "commits": 399,
         "contributors": 2,
-        "last_update_str": "5 days ago",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 0,
         "processed_details": true,
@@ -8842,7 +9007,7 @@
         "has_issues": false,
         "commits": 2783,
         "contributors": 217,
-        "last_update_str": "1 weeks ago",
+        "last_update_str": "2 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 0,
         "processed_details": true,
@@ -8910,9 +9075,9 @@
         "fork": false,
         "license": "MIT License",
         "default_branch": "main",
-        "open_issues_count": 1,
-        "size": 193,
-        "last_update": "2026-12-14T09:42:18+00:00",
+        "open_issues_count": 2,
+        "size": 195,
+        "last_update": "2026-12-21T06:47:24+00:00",
         "created_at_api": "2026-12-07T20:47:41+00:00",
         "has_issues": true,
         "commits": 6,
@@ -8942,7 +9107,7 @@
         "issue_health": {
             "health_score": 100,
             "status": "healthy",
-            "avg_response_hours": 0,
+            "avg_response_hours": 0.0,
             "stale_issues_count": 0
         },
         "bus_factor": {
@@ -8966,13 +9131,13 @@
         "license": "MIT License",
         "default_branch": "main",
         "open_issues_count": 0,
-        "size": 1998,
-        "last_update": "2026-12-16T16:36:52+00:00",
+        "size": 1650,
+        "last_update": "2026-12-22T16:10:37+00:00",
         "created_at_api": "2026-12-13T14:18:16+00:00",
         "has_issues": false,
         "commits": 1152,
         "contributors": 38,
-        "last_update_str": "3 days ago",
+        "last_update_str": "4 days ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 0,
         "processed_details": true,
@@ -9031,7 +9196,7 @@
         "has_issues": false,
         "commits": 1255,
         "contributors": 79,
-        "last_update_str": "6 days ago",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 0,
         "processed_details": true,
@@ -9110,7 +9275,7 @@
         "has_issues": false,
         "commits": 6844,
         "contributors": 1167,
-        "last_update_str": "5 days ago",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 0,
         "processed_details": true,
@@ -9177,7 +9342,7 @@
         "full_name": "fabriziosalmi/web-kick",
         "description": "Automatic Bass Drum Kick Generator",
         "stars": 0,
-        "forks": 1,
+        "forks": 0,
         "watchers": 0,
         "language": "JavaScript",
         "archived": false,
@@ -9193,7 +9358,7 @@
         "has_issues": true,
         "commits": 64,
         "contributors": 2,
-        "last_update_str": "5 days ago",
+        "last_update_str": "1 weeks ago",
         "avg_issue_resolution_time": 149248.33333333334,
         "closed_issues_count": 1,
         "processed_details": true,
@@ -9212,7 +9377,7 @@
             }
         },
         "version": "v1.1.0",
-        "status": "🔥 ACTIVE",
+        "status": "✅ ACTIVE",
         "momentum": {
             "score": 0,
             "stars_7d": 0,
@@ -9251,7 +9416,7 @@
         "created_at_api": "2026-09-01T13:31:46+00:00",
         "has_issues": false,
         "commits": 2400,
-        "contributors": 307,
+        "contributors": 308,
         "last_update_str": "3 months ago",
         "avg_issue_resolution_time": 0.0,
         "closed_issues_count": 0,
